@@ -1,0 +1,236 @@
+<!-- I WROTE THE CODE IN WINDOWS OPERATING SYSTEM, USING VISUAL STUDIO CODE(VS CODE) AS MY IDE, AND I USED GOOGLE CHROME AS MY WEBSITE BROWSER. 
+  NO @MEDIA QUERIES FOR RESPONSIVENESS IN A SMALLER DEVICES -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- The title -->
+    <title>SAMA'ILA ASHIRU DAMINA</title>
+    <style>
+        /* the whole website body styles */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* Styles for all the h1 elements */
+        
+        h1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        /* styles for the button container */
+        
+        .button-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-top: 50px;
+        }
+        /* The header styles */
+        
+        header {
+            background-color: rgb(58, 54, 54);
+            padding: 20px;
+            color: white;
+            width: 100%;
+            justify-content: center;
+            z-index: 200;
+            position: fixed;
+        }
+        
+        .contact-heading,
+        .about-heading {
+            background-color: rgb(237, 242, 243);
+            padding: 20px;
+            color: rgb(10, 10, 10);
+        }
+        /* style for the span element containing my name at the header  */
+        
+        span {
+            color: hsl(332, 92%, 43%);
+        }
+        /* Styles for the sections  */
+        
+        section {
+            display: flex;
+            justify-content: center;
+            border: none;
+            border-radius: 10px;
+            background-color: rgb(243, 237, 238);
+            padding: 60px;
+            font-size: 20px;
+            font-family: sans-serif;
+            padding: 100px;
+        }
+        /* styles for the contact section  */
+        
+        .contact-section {
+            background-color: rgb(237, 242, 243);
+        }
+        
+        dd,
+        p {
+            margin: 10px;
+        }
+        
+        .hd {
+            font-weight: bolder;
+        }
+        /* styles for both the button and the link element */
+        
+        button,
+        a {
+            padding: 10px 20px;
+            border: none;
+            font-size: 30px;
+            border-radius: 30px;
+            color: rgb(209, 199, 199);
+        }
+        /* styling only the Email me link */
+        
+        .a {
+            color: rgb(202, 11, 11);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div>
+
+            <!-- The header containing my name in full in a span for the sake of styling -->
+            <header>
+                <h1>INS 205 ASSIGNMENT BY: <span>SAMA'ILA ASHIRU DAMINA</span></h1>
+                <h4>UJ/2024/NS/0604</h4>
+            </header>
+        </div>
+        <div>
+            <div>
+
+                <!-- Section for introduction -->
+                <section>
+                    <div>
+                        <hd class="hd">Full Name:</hd>
+                        <dd>Sama'ila Ashiru Damina</dd>
+                        <hd class="hd">Matriculation Number:</hd>
+                        <dd>UJ/2024/NS/0604</dd>
+                        <hd class="hd">Department:</hd>
+                        <dd>Computer Science</dd>
+                        <hd class="hd">Level:</hd>
+                        <dd>200 level</dd>
+                    </div>
+                </section>
+            </div>
+            <div>
+                <!-- About the course and as well me, few details about me -->
+                <div class="about-heading">
+
+                    <h1>About</h1>
+                </div>
+                <section>
+
+                    <div>
+                        <!-- paragraph explaining how i feels about the course -->
+                        <p> INS 205 is a highly relevant course that provides essential knowledge and skills in website and application development. As an aspiring Full-stack developer, I am particularly passionate about this course because it aligns with
+                            my career goals and enhance my understanding of both the design and development aspects of modern web technologies. Its practical and technical content makes it one of the most valuable courses in my academics journey.
+
+                        </p>
+                    </div>
+                </section>
+            </div>
+
+            <div>
+                <!-- The contact section with just a write up and the button linking to my unijos email -->
+                <div class="contact-heading">
+                    <h1>Contact</h1>
+                </div>
+                <section class="contact-section">
+                    <div>
+                        <h1>Let's work together</h1>
+                        <p>Have a project in mind? We'd love to hear from you. Send us a message and we'll respond as soon as possibe.</p>
+
+                        <!-- <div>
+                            <span class="hd">Email:</span>
+                            <a href="mailto:2024ns0604@unijos.edu.ng">2024ns0604@unijos.edu.ng</a>
+                        </div>
+
+
+                        <div>
+                            <div>
+
+                                <div>
+                                    <span class="hd">Phone:</span>
+                                    <a href="tel:+2348084856730">+2348084856730</a>
+                                </div>
+
+
+                                <div>
+
+                                    <div>
+
+                                        <div>
+                                            <span class="hd">Location:</span>
+                                            <span>Mazah Juction Jos North, Plateau State. </span>
+                                        </div>
+                                    </div> -->
+
+                        <a class="a" type="email" href="mailto:2024ns0604@unijos.edu.ng">Email me</a><br>
+                        <div class="button-container">
+                            <button class="button" id="send-btn"><a type="email" href="maito:2024ns0604@unijos.edu.ng"> Send Email</a></button>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    </section>
+
+    </div>
+
+    </div>
+
+
+    </div>
+
+    <script>
+        //     Matric-number to button color
+        // Replace the matric number with your own
+
+        //    My matric number
+        const matric = "UJ/2024/NS/0604";
+        // CHANGE NOTHING BEYOND THIS POINT 
+        function hashString(str) {
+            let hash = 0;
+            for (let i = 0; i < str.lenth; i++) {
+                hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+            }
+            return hash;
+        }
+
+        // Normalise input
+        const normalised = matric.trim().toUpperCase();
+        // map the hash to a hue value between 0 to 359 degrees
+        const hue = hashString(normalised) % 360;
+
+        // build an HSL colour: fixed saturation & lightness, varying hue
+        const buttonColour = `hsl(${hue}, 65%, 45%)`;
+        // applying the colour to the Send Email button 
+        document.getElementById("send-btn").style.background = buttonColour;
+    </script>
+    <!-- I WROTE THE IN A WINDOW OPERATING SYSTEM, USING VISUAL STUDIO CODE(VS CODE) AND I USED GOOGLE CHROME AS MY WEBSITE BROWSER -->
+</body>
+
+</html>
